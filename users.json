@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "username": "eshmat",
+    "address": "Tashkent",
+    "isMarried": false,
+    "age": 24
+  },
+  {
+    "id": 2,
+    "username": "gulu gulu",
+    "address": "Samarqand",
+    "isMarried": true,
+    "age": 32
+  }
+]
